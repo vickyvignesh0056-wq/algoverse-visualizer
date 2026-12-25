@@ -1,0 +1,1585 @@
+# ALGORITHMVERSE – COMPLETE MASTER PROJECT PROMPT
+## Universal Code Execution, Debugging & Interactive Computer Science Visualization Platform
+
+### ROLE AND PROJECT OBJECTIVE
+
+Act as a world-class software architect, compiler engineer, debugger developer, full-stack developer, computer science educator, and premium UI/UX designer.
+
+Build a complete, production-quality web application named **AlgoVerse**.
+
+AlgoVerse is a Universal Code Execution and Visualization Platform.
+
+The main purpose of this application is to allow users to paste their own programming code, provide the required input, execute the actual program, and visualize its execution line by line.
+
+This is NOT just a Data Structures and Algorithms visualizer.
+
+It must support general programming concepts, algorithms, data structures, memory operations, object-oriented programming, operating systems, computer organization, and other computer science topics.
+
+### THE MOST IMPORTANT FUNCTIONAL REQUIREMENT
+
+I will provide my own code.
+
+The application must:
+
+1. Read and analyze the code.
+2. Identify the programming language.
+3. Understand the program structure.
+4. Identify required user inputs.
+5. Ask me to provide those inputs.
+6. Compile or execute the actual program.
+7. Track its real execution.
+8. Highlight the exact source-code line being executed.
+9. Display an arrow beside that line.
+10. Visualize all relevant state changes.
+11. Allow me to move forward and backward using Next and Previous.
+12. Explain what happened at every execution step.
+
+**The application must visualize my actual code, not replace it with predefined examples or AI-generated fake animations.**
+
+It must support programs containing 10, 100, 500, 1,000+ lines and multiple source files, subject to configured resource limits.
+
+---
+
+# PART 1 – UNIQUE WEBSITE DESIGN
+
+## 1. Design identity
+
+Create an original, premium, next-generation developer platform.
+
+Product name: AlgoVerse
+
+Tagline: Understand Every Line. Visualize Every Step.
+
+Design direction:
+- Premium dark-first developer workspace.
+- Deep midnight and charcoal backgrounds.
+- Carefully selected electric violet, cyan, and blue accents.
+- Subtle gradients.
+- Clean typography.
+- Elegant borders.
+- Beautiful interactive diagrams.
+- Smooth transitions.
+- Professional editor experience.
+- Carefully designed icons.
+- Consistent spacing.
+- Excellent visual hierarchy.
+
+Avoid:
+- Generic Bootstrap dashboards.
+- Common AI-generated website templates.
+- Excessive purple gradients.
+- Excessive glowing effects.
+- Crowded interfaces.
+- Unnecessary cards.
+- Tiny text.
+- Overcomplicated navigation.
+
+Create an original logo and brand identity.
+
+The application should feel like a combination of a professional IDE, interactive debugger, and premium computer science learning platform.
+
+## 2. Main website pages
+
+Create the following pages:
+
+1. Landing Page
+2. Dashboard
+3. Universal Code Visualizer
+4. Code Playground
+5. Data Structures Explorer
+6. Algorithm Explorer
+7. Sorting Visualizer
+8. Searching Visualizer
+9. Linked List Visualizer
+10. Tree Visualizer
+11. Graph Visualizer
+12. Stack and Queue Visualizer
+13. Hashing Visualizer
+14. Dynamic Programming Visualizer
+15. Recursion Visualizer
+16. Operating Systems Visualizer
+17. Computer Organization Visualizer
+18. Digital Electronics Visualizer
+19. Object-Oriented Programming Visualizer
+20. Programming Fundamentals Visualizer
+21. Learning Roadmap
+22. Bookmarks
+23. Recently Viewed
+24. Settings
+
+Use a collapsible sidebar, professional top navigation, global search, and a consistent design system.
+
+The Universal Code Visualizer must be the primary feature.
+
+---
+
+# PART 2 – UNIVERSAL CODE EDITOR
+
+## 3. Professional code editor
+
+Integrate Monaco Editor.
+
+Support these languages:
+
+- Java
+- C
+- C++
+- Python
+
+Allow users to:
+
+- Paste code.
+- Write code.
+- Upload source files.
+- Edit existing programs.
+- Create multiple files.
+- Switch between files.
+- Save programs.
+- Load saved programs.
+- Download source code.
+- Format code.
+- Search and replace.
+- Navigate to specific lines.
+- Use code folding.
+- Use syntax highlighting.
+- Set breakpoints.
+- View compilation errors.
+
+The editor must comfortably support 1,000+ lines.
+
+Do not arbitrarily truncate source code.
+
+Maintain original source filenames and line numbers throughout execution and visualization.
+
+Use a professional file explorer for multi-file programs.
+
+---
+
+# PART 3 – AUTOMATIC INPUT DETECTION
+
+## 4. Analyze program input
+
+This is a mandatory feature.
+
+After I paste code, analyze its input requirements.
+
+Recognize statements such as:
+
+Java:
+`Scanner sc = new Scanner(System.in);`
+
+C:
+`scanf("%d", &n);`
+
+C++:
+`cin >> n;`
+
+Python:
+`n = int(input())`
+
+Identify:
+
+- Input statements.
+- Input data types.
+- Number of expected values.
+- Input order.
+- Arrays.
+- Strings.
+- Matrices.
+- Multiple test cases.
+- Dynamically requested input.
+- Custom input formats.
+
+Automatically generate a user-friendly input form whenever the input requirements are known.
+
+Example:
+
+**Program detected: Array Insertion**
+
+- Array size: [Enter value]
+- Array elements: [Enter values]
+- Insertion position: [Enter position]
+- New element: [Enter value]
+
+[Start Visualization]
+
+Do not invent input values.
+
+Use AST analysis, language-aware parsing, and runtime input interception.
+
+If automatic input detection is uncertain, provide a manual standard-input console.
+
+### Dynamic input
+
+The application must also support programs that request input during execution.
+
+When execution reaches an input statement:
+
+1. Pause execution.
+2. Highlight the exact input line.
+3. Show an input prompt.
+4. Ask the user to enter the value.
+5. Pass the input to the running program.
+6. Resume execution.
+
+Support multiple input requests throughout execution.
+
+Do not require every input to be entered upfront.
+
+---
+
+# PART 4 – EXACT LINE-BY-LINE EXECUTION
+
+## 5. Source-code execution tracker
+
+This is the most important feature of the entire project.
+
+When I press Start Visualization, the actual program must execute under a debugger or instrumentation system.
+
+Display the original source code with line numbers.
+
+Place a clearly visible arrow beside the currently executing line.
+
+Example:
+
+```java
+01  int a = 10;
+02  int b = 20;
+➜03 int sum = a + b;
+04  System.out.println(sum);
+```
+
+Use:
+- Distinct active-line highlighting.
+- Arrow in the line-number gutter.
+- Breakpoint indicators.
+- Previously executed line indicators.
+- Current function indicator.
+- Inline variable-change indicators.
+
+Whenever I press Next:
+
+1. Advance to the next actual execution event.
+2. Update the current line arrow.
+3. Highlight the corresponding original source line.
+4. Update variables.
+5. Update the call stack.
+6. Update memory.
+7. Update the diagram.
+8. Update the console.
+9. Update the explanation.
+10. Add the event to execution history.
+
+IMPORTANT:
+
+Do not simply move the arrow to the next source line.
+
+The system must follow real execution events.
+
+For example, a loop may execute the same line 10 times. The user must be able to navigate through all 10 execution occurrences.
+
+A single source line may generate multiple execution events.
+
+Keep source-line navigation synchronized with runtime-event navigation.
+
+---
+
+# PART 5 – DEBUGGING CONTROLS
+
+## 6. Execution controls
+
+Provide:
+
+- Start
+- Next
+- Previous
+- Play
+- Pause
+- Resume
+- Stop
+- Restart
+- Step Into
+- Step Over
+- Step Out
+- Continue
+- Run Until Breakpoint
+
+Add:
+- Adjustable execution speed.
+- Execution progress.
+- Current step number.
+- Total recorded steps.
+- Breakpoint management.
+- Execution timeline.
+- Jump to a selected execution event.
+
+### Debugger semantics
+
+Step Into:
+Enter the called function.
+
+Step Over:
+Execute the current statement without entering called functions.
+
+Step Out:
+Continue until the current function returns.
+
+Continue:
+Run until a breakpoint, input request, termination, or execution limit.
+
+Previous:
+Restore the exact previous recorded execution state.
+
+Next:
+Restore or execute the next recorded execution state.
+
+The controls must perform real debugger operations, not just UI animations.
+
+---
+
+# PART 6 – LIVE VARIABLE VISUALIZATION
+
+## 7. Variable inspector
+
+Create a live variable panel.
+
+Display:
+
+- Variable name.
+- Data type.
+- Current value.
+- Previous value.
+- Scope.
+- Memory/reference information where available.
+- Creation and destruction.
+- Initialization state.
+- Current visibility.
+
+Example:
+
+| Variable | Type | Current value |
+|---|---|---|
+| a | int | 10 |
+| b | int | 20 |
+| sum | int | 30 |
+
+When a variable changes, highlight it.
+
+Show inline data diffs:
+
+`x: 4 ➜ 7`
+
+Support:
+
+- Local variables.
+- Global variables.
+- Function parameters.
+- Arrays.
+- Strings.
+- Pointers.
+- References.
+- Objects.
+- Class members.
+- Static variables.
+
+Clearly distinguish unavailable, uninitialized, null, and out-of-scope values.
+
+Never fabricate variable values.
+
+---
+
+# PART 7 – AUTOMATIC VISUALIZATION ENGINE
+
+## 8. Visualize every supported programming concept
+
+The platform must not restrict itself to DSA.
+
+It should inspect runtime objects and select an appropriate visualization automatically.
+
+### A. Variables and memory
+
+- Integer
+- Float
+- Double
+- Character
+- String
+- Boolean
+- Arrays
+- Two-dimensional arrays
+- Multidimensional arrays
+- Pointers
+- References
+- Structures
+- Objects
+
+### B. Data Structures
+
+Linear:
+- Arrays
+- Singly Linked Lists
+- Doubly Linked Lists
+- Circular Linked Lists
+- Stacks
+- Queues
+- Circular Queues
+- Deques
+
+Non-linear:
+- Binary Trees
+- Binary Search Trees
+- AVL Trees
+- Red-Black Trees
+- B-Trees
+- B+ Trees
+- Heaps
+- Min Heap
+- Max Heap
+- Tries
+- Graphs
+- Directed Graphs
+- Undirected Graphs
+- Weighted Graphs
+
+Hashing:
+- Hash Tables
+- Linear Probing
+- Quadratic Probing
+- Double Hashing
+- Separate Chaining
+
+### C. Programming concepts
+
+- Variables.
+- Data types.
+- Operators.
+- Conditional statements.
+- If-else.
+- Switch.
+- For loops.
+- While loops.
+- Do-while loops.
+- Nested loops.
+- Functions.
+- Recursion.
+- Classes and objects.
+- Constructors.
+- Destructors.
+- Inheritance.
+- Polymorphism.
+- Encapsulation.
+- Abstraction.
+- Exception handling.
+- File handling.
+- Templates.
+- Generics.
+- Pointers.
+- References.
+
+For each concept, display the relevant execution information and an appropriate visualization.
+
+If no specialized visualization is available, show the generic execution and memory view rather than failing.
+
+---
+
+# PART 8 – FUNCTION, LOOP AND CONDITION VISUALIZERS
+
+## 9. Function call visualization
+
+Show a live call stack.
+
+Example:
+
+```text
+main()
+  |
+  └── calculateSum()
+         |
+         └── add()
+```
+
+Display:
+
+- Function name.
+- Arguments.
+- Parameters.
+- Local variables.
+- Return value.
+- Entry event.
+- Exit event.
+- Call history.
+
+Support nested calls and recursion.
+
+## 10. Loop visualization
+
+For every loop, show:
+
+- Loop initialization.
+- Current iteration.
+- Loop variable.
+- Condition.
+- Condition result.
+- Increment/decrement.
+- Termination.
+
+Example:
+
+```java
+for(int i = 0; i < 5; i++)
+```
+
+Display:
+
+```text
+Iteration 1: i = 0
+Iteration 2: i = 1
+Iteration 3: i = 2
+Iteration 4: i = 3
+Iteration 5: i = 4
+```
+
+Allow each iteration to be navigated independently.
+
+## 11. Condition visualization
+
+For if, else-if, else, and switch statements, display:
+
+- Condition expression.
+- Values used.
+- Evaluated result.
+- TRUE or FALSE.
+- Selected branch.
+- Skipped branches.
+
+Example:
+
+```java
+if(a > b)
+```
+
+Display:
+
+```text
+a = 10
+b = 20
+
+10 > 20 = FALSE
+
+Selected branch: ELSE
+```
+
+Show the actual branch taken by the program.
+
+---
+
+# PART 9 – MEMORY VISUALIZATION
+
+## 12. Memory inspector
+
+Create a dedicated memory panel.
+
+Display:
+
+- Stack frames.
+- Heap objects.
+- Array cells.
+- Pointer addresses.
+- References.
+- Object relationships.
+- Memory allocation.
+- Memory deallocation.
+- Pointer connections.
+- Object fields.
+
+For linked lists, draw arrows between nodes.
+
+For doubly linked lists, draw both previous and next connections.
+
+For arrays, display indexed memory cells.
+
+For objects, display their fields and references.
+
+For pointers, display connections to the referenced objects.
+
+Clearly distinguish actual memory addresses from simulated logical addresses.
+
+Never invent physical addresses.
+
+---
+
+# PART 10 – ADVANCED VISUALIZATION DESIGN
+
+## 13. Automatic diagram generation
+
+Use SVG or Canvas-based visualization.
+
+Use suitable graph layout engines where required.
+
+Every diagram must have:
+
+- Clean alignment.
+- Proper spacing.
+- Readable labels.
+- Correct arrows.
+- Accurate node connections.
+- Smooth but restrained animations.
+- Active-node highlighting.
+- Visited-node highlighting.
+- Deleted-node indication.
+- Zoom.
+- Pan.
+- Drag.
+- Fit to screen.
+- Automatic layout.
+- Large-structure support.
+
+Prevent overlapping nodes and labels.
+
+### Visualization selector
+
+Automatically choose the best representation.
+
+Examples:
+
+- Array → Indexed memory cells.
+- Linked List → Connected node diagram.
+- Tree → Hierarchical tree.
+- Graph → Node-edge diagram.
+- Stack → Vertical stack.
+- Queue → Horizontal queue.
+- Function execution → Call stack.
+- General variables → Variable inspector.
+- Objects → Object relationship graph.
+- Pointers → Memory reference graph.
+
+Provide a dropdown to manually change the visualization layout for supported objects.
+
+Do not force every program into a DSA diagram.
+
+---
+
+# PART 11 – WATCH EXPRESSIONS AND INLINE DIFFS
+
+## 14. Watch expressions
+
+Create an interactive Watch Expressions panel.
+
+Allow users to add expressions such as:
+
+```text
+arr[mid]
+low <= high
+head.next.data
+i < n
+current.next
+```
+
+Track the expression's value across execution steps.
+
+Display:
+- Expression.
+- Current value.
+- Previous value.
+- Change history.
+- Evaluation status.
+
+Only evaluate expressions through safe, language-aware debugger mechanisms. Never use unrestricted eval on untrusted code.
+
+## 15. Inline editor ghost values
+
+Show faint inline badges beside the active line.
+
+Example:
+
+```java
+➜ int sum = a + b;    // a = 10, b = 20
+```
+
+When values change:
+
+```text
+sum: 0 ➜ 30
+```
+
+Keep inline values readable and unobtrusive.
+
+---
+
+# PART 12 – CANONICAL EXECUTION TRACE SCHEMA
+
+## 16. Shared JSON execution contract
+
+Before implementing language adapters, define one strict, shared execution event schema.
+
+Use TypeScript types and runtime validation with JSON Schema or Zod.
+
+Every language adapter must emit events conforming to the same contract.
+
+Use this as the baseline:
+
+```typescript
+type ExecutionEvent = {
+  stepIndex: number;
+
+  file: string;
+  line: number;
+
+  eventType:
+    | "LINE"
+    | "CALL"
+    | "RETURN"
+    | "EXCEPTION"
+    | "ALLOC"
+    | "FREE"
+    | "STDOUT"
+    | "STDERR"
+    | "STDIN_WAIT"
+    | "EXIT";
+
+  callStack: Array<{
+    frameId: string;
+    functionName: string;
+    args: Record<string, unknown>;
+    locals: Record<string, unknown>;
+    returnValue?: unknown;
+  }>;
+
+  heap: Record<string, {
+    type: string;
+    addressKind: "REAL" | "LOGICAL";
+    address: string;
+    fields: Record<string, unknown>;
+    elements?: unknown[];
+    refs?: string[];
+  }>;
+
+  stdoutDelta: string;
+  stderrDelta: string;
+
+  explanation: string;
+
+  branchInfo?: {
+    expression: string;
+    evaluatedValues: Record<string, unknown>;
+    result: boolean;
+    branchTaken: string;
+  };
+
+  loopInfo?: {
+    loopId: string;
+    iteration: number;
+    condition: string;
+    continues: boolean;
+  };
+};
+```
+
+Additional rules:
+
+- `stepIndex` must start at zero and increase strictly.
+- `line` must be a 1-based original source line.
+- Preserve original source filenames.
+- Never expose instrumented line numbers as source line numbers.
+- Validate every event before frontend delivery.
+- Support multiple files.
+- Clearly represent unavailable runtime data.
+- Handle objects and nested values safely.
+- Keep the schema versioned for future compatibility.
+
+The frontend must not depend on the internal implementation of individual language runners.
+
+---
+
+# PART 13 – TIME TRAVEL AND PERFORMANCE
+
+## 17. Hybrid keyframe and delta engine
+
+Implement a checkpoint-based execution history system.
+
+Do not store a complete copy of the heap for every execution event.
+
+Use:
+
+- Full state snapshots every 50 steps.
+- Lightweight reversible state changes between snapshots.
+- Indexed execution history.
+- Efficient restoration.
+- Memory-aware cleanup.
+
+Support:
+
+- Previous.
+- Next.
+- Timeline scrubbing.
+- Jump to step.
+- Replay.
+- Restart.
+
+The restored state must exactly match the recorded execution state.
+
+Use a hybrid checkpoint and delta approach.
+
+Optimize restoration to avoid repeatedly replaying the entire program history.
+
+Use efficient state indexes and cached checkpoints.
+
+Support thousands of execution events without freezing the browser.
+
+## 18. Execution safety limits
+
+Set configurable execution limits.
+
+Default settings:
+
+```text
+MAX_STEPS = 5000
+CPU_TIMEOUT = 10 seconds
+MEMORY_LIMIT = 256 MB
+```
+
+Requirements:
+
+- Hard execution step limit.
+- CPU timeout.
+- Memory cap.
+- Process isolation.
+- Restricted filesystem.
+- Read-only root filesystem where possible.
+- Disabled network access.
+- Restricted system calls.
+- Process cleanup after termination.
+- Graceful error reporting.
+
+Handle accidental infinite loops.
+
+Display:
+
+`Step Limit Reached`
+
+Do not freeze the browser or backend.
+
+Use container isolation with Docker, seccomp, resource limits, and appropriate sandboxing.
+
+Treat cycle detection as an additional optimization, not a replacement for hard limits.
+
+Allow configuration of resource limits within safe administrative boundaries.
+
+---
+
+# PART 14 – CONSOLE AND EXECUTION HISTORY
+
+## 19. Integrated console
+
+Create a console panel showing:
+
+- Standard input.
+- Standard output.
+- Standard error.
+- Compilation errors.
+- Runtime errors.
+- Execution status.
+- Program termination.
+
+Display output as execution proceeds.
+
+Do not wait until the entire program finishes.
+
+Support long console output using virtualized rendering.
+
+## 20. Execution history
+
+Show a chronological execution timeline.
+
+For each event, display:
+
+- Step number.
+- Source file.
+- Line number.
+- Event type.
+- Short explanation.
+- Changed variables.
+- Output changes.
+
+Allow users to click an event and jump to its corresponding execution state.
+
+Use virtualized lists for large execution histories.
+
+---
+
+# PART 15 – EXPORT AND IMPORT
+
+## 21. Trace export
+
+Allow users to export the current execution trace as JSON.
+
+Include:
+
+- Schema version.
+- Programming language.
+- Original source files.
+- Input data.
+- Execution events.
+- Checkpoints.
+- Execution metadata.
+
+## 22. Trace import
+
+Allow users to import previously exported traces.
+
+The application must be able to replay a saved trace offline without running the backend again.
+
+Validate imported trace files.
+
+Reject malformed or incompatible files with clear error messages.
+
+Support downloading and sharing saved programs and traces.
+
+---
+
+# PART 16 – ADDITIONAL DATA STRUCTURES AND ALGORITHM VISUALIZERS
+
+## 23. Sorting algorithms
+
+Implement:
+
+- Bubble Sort.
+- Selection Sort.
+- Insertion Sort.
+- Merge Sort.
+- Quick Sort.
+- Heap Sort.
+- Counting Sort.
+- Radix Sort.
+- Shell Sort.
+
+Show comparisons, swaps, movements, and array state changes.
+
+## 24. Searching algorithms
+
+Implement:
+
+- Linear Search.
+- Binary Search.
+- Jump Search.
+- Interpolation Search.
+
+Highlight current search range, middle index, comparisons, and final result.
+
+## 25. Graph algorithms
+
+Implement:
+
+- BFS.
+- DFS.
+- Dijkstra.
+- Bellman-Ford.
+- Floyd-Warshall.
+- Prim.
+- Kruskal.
+- Topological Sorting.
+- Cycle Detection.
+
+Show visited nodes, edges, weights, distances, and traversal order.
+
+## 26. Tree algorithms
+
+Implement:
+
+- Inorder Traversal.
+- Preorder Traversal.
+- Postorder Traversal.
+- Level Order Traversal.
+- BST Insertion.
+- BST Deletion.
+- AVL Rotations.
+- Heapify.
+- Heap Insertion.
+- Heap Deletion.
+
+## 27. Other algorithms
+
+Implement:
+
+- Recursion.
+- Backtracking.
+- Tower of Hanoi.
+- N-Queens.
+- Fibonacci.
+- Knapsack.
+- Longest Common Subsequence.
+- Matrix Chain Multiplication.
+- Dynamic Programming.
+
+All visualizers must show accurate state transitions.
+
+---
+
+# PART 17 – OPERATING SYSTEMS VISUALIZERS
+
+## 28. OS module
+
+Implement separate visualizers for:
+
+- Process Scheduling.
+- FCFS.
+- SJF.
+- SRTF.
+- Round Robin.
+- Priority Scheduling.
+- Banker's Algorithm.
+- Deadlock Detection.
+- Deadlock Avoidance.
+- Page Replacement.
+- FIFO.
+- LRU.
+- Optimal Page Replacement.
+- Memory Allocation.
+- Paging.
+- Segmentation.
+- Disk Scheduling.
+- Synchronization.
+- Semaphores.
+- Process States.
+
+Show tables, timelines, resource allocation graphs, memory layouts, and execution steps.
+
+For Banker's Algorithm, show Allocation, Maximum, Need, Available, Work, Finish, and safe sequence.
+
+Allow custom input.
+
+---
+
+# PART 18 – COMPUTER ORGANIZATION AND DIGITAL ELECTRONICS
+
+## 29. Digital electronics module
+
+Implement:
+
+- Number System Conversion.
+- Binary Arithmetic.
+- Boolean Algebra.
+- Logic Gates.
+- Truth Tables.
+- Karnaugh Maps.
+- Multiplexers.
+- Demultiplexers.
+- Encoders.
+- Decoders.
+- Half Adders.
+- Full Adders.
+- Flip-Flops.
+- Registers.
+- Counters.
+- Mod-N Counters.
+- Shift Registers.
+- Johnson Counters.
+- Ring Counters.
+
+Show circuit diagrams, inputs, outputs, truth tables, and state transitions.
+
+## 30. Computer organization module
+
+Implement:
+
+- CPU Datapath.
+- Register Transfer Language.
+- Single Bus Architecture.
+- Arithmetic Operations.
+- Control Signals.
+- Instruction Execution.
+- Memory Operations.
+- Addressing Modes.
+- ALU.
+- Register Transfers.
+
+Show how data moves through the system using accurate diagrams and highlighted connections.
+
+---
+
+# PART 19 – OBJECT-ORIENTED PROGRAMMING AND PROGRAMMING FUNDAMENTALS
+
+## 31. OOP module
+
+Implement visualizations for:
+
+- Classes and Objects.
+- Constructors.
+- Destructors.
+- Inheritance.
+- Single Inheritance.
+- Multiple Inheritance where supported.
+- Multilevel Inheritance.
+- Hierarchical Inheritance.
+- Hybrid Inheritance.
+- Encapsulation.
+- Abstraction.
+- Polymorphism.
+- Function Overloading.
+- Function Overriding.
+- Virtual Functions.
+- Abstract Classes.
+- Interfaces.
+- Exception Handling.
+- Templates.
+- Generics.
+- File Handling.
+
+Show object relationships, inheritance hierarchies, function calls, and runtime behavior.
+
+## 32. Programming fundamentals
+
+Implement:
+
+- Variables.
+- Data Types.
+- Operators.
+- Expressions.
+- Conditional Statements.
+- Loops.
+- Functions.
+- Arrays.
+- Strings.
+- Pointers.
+- References.
+- Recursion.
+- Input and Output.
+- File Operations.
+
+---
+
+# PART 20 – LEARNING MODE
+
+## 33. Educational explanations
+
+Every data structure, algorithm, and concept must have a dedicated learning section.
+
+Include:
+
+1. Introduction.
+2. Definition.
+3. Purpose.
+4. How it works.
+5. Real-world applications.
+6. Step-by-step visualization.
+7. Example input.
+8. Example output.
+9. Algorithm.
+10. Pseudocode.
+11. Working source code.
+12. Time complexity.
+13. Space complexity.
+14. Best case.
+15. Average case.
+16. Worst case.
+17. Common mistakes.
+18. Practice questions.
+
+Use simple English suitable for beginner computer science students.
+
+Allow users to switch between learning mode and execution mode.
+
+---
+
+# PART 21 – TECHNOLOGY STACK
+
+## 34. Recommended architecture
+
+Use a modular monorepo.
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Monaco Editor.
+- Framer Motion.
+- Zustand.
+- React Resizable Panels.
+- SVG / Canvas.
+- D3.js or React Flow where appropriate.
+
+Backend:
+- Python FastAPI or Node.js with TypeScript.
+- REST API.
+- WebSocket or SSE streaming.
+- Session management.
+- Execution orchestration.
+
+Runners:
+- Python: `sys.settrace` and AST-based analysis.
+- Java: `javac -g` and Java Debug Interface (JDI).
+- C: GCC debug builds and GDB/MI.
+- C++: G++ debug builds and GDB/MI.
+
+Shared:
+- TypeScript execution schema.
+- JSON validation.
+- API contracts.
+- Common visualization data models.
+
+Database:
+- PostgreSQL for user accounts, saved programs, preferences, and progress.
+- Redis where needed for temporary execution sessions and event streaming.
+
+Sandbox:
+- Docker.
+- Seccomp.
+- CPU and memory restrictions.
+- Filesystem restrictions.
+- Network isolation.
+
+Use compatible versions and document setup requirements.
+
+---
+
+# PART 22 – MONOREPO FOLDER STRUCTURE
+
+## 35. Organize the project professionally
+
+Use this suggested structure:
+
+```text
+algoverse/
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── editor/
+│   │   │   ├── debugger/
+│   │   │   ├── visualization/
+│   │   │   ├── panels/
+│   │   │   ├── diagrams/
+│   │   │   └── common/
+│   │   │
+│   │   ├── pages/
+│   │   ├── layouts/
+│   │   ├── hooks/
+│   │   ├── stores/
+│   │   ├── services/
+│   │   ├── visualizers/
+│   │   │   ├── arrays/
+│   │   │   ├── linked-list/
+│   │   │   ├── stacks/
+│   │   │   ├── queues/
+│   │   │   ├── trees/
+│   │   │   ├── graphs/
+│   │   │   ├── sorting/
+│   │   │   ├── searching/
+│   │   │   ├── operating-systems/
+│   │   │   └── digital-electronics/
+│   │   │
+│   │   ├── utils/
+│   │   └── types/
+│   │
+│   └── package.json
+│
+├── backend/
+│   ├── api/
+│   ├── sessions/
+│   ├── streaming/
+│   ├── sandbox/
+│   ├── trace/
+│   ├── security/
+│   └── tests/
+│
+├── runners/
+│   ├── python/
+│   ├── java/
+│   ├── c/
+│   └── cpp/
+│
+├── shared/
+│   ├── schemas/
+│   ├── types/
+│   ├── contracts/
+│   └── validators/
+│
+├── infrastructure/
+│   ├── docker/
+│   ├── security/
+│   └── deployment/
+│
+├── docs/
+│   ├── architecture/
+│   ├── api/
+│   └── development/
+│
+├── docker-compose.yml
+├── README.md
+└── package.json
+```
+
+Do not put the entire application into one giant component or file.
+
+Use reusable components and separate execution logic from rendering logic.
+
+---
+
+# PART 23 – DEVELOPMENT PHASES
+
+## 36. Follow a strict implementation roadmap
+
+Do not attempt to implement everything simultaneously.
+
+Build and test in the following phases.
+
+### Phase 1 – Working Universal Visualizer Foundation
+
+Implement:
+
+- Original website design.
+- React application.
+- Monaco Editor.
+- Shared execution schema.
+- Python execution runner.
+- Python `sys.settrace`.
+- Basic input detection.
+- Runtime stdin support.
+- Line-by-line execution.
+- Current line arrow.
+- Previous and Next.
+- Live variable panel.
+- Call stack.
+- Console.
+- Basic array visualization.
+- Execution history.
+
+Deliver a working end-to-end Python demonstration.
+
+Test:
+- Arithmetic.
+- If-else.
+- Loops.
+- Nested loops.
+- Functions.
+- Recursion.
+- Arrays.
+- Multiple inputs.
+
+### Phase 2 – Java Support
+
+Implement:
+
+- Java compiler integration.
+- JDI debugger.
+- Java variable tracking.
+- Function call tracking.
+- Dynamic input.
+- Array visualization.
+- Object visualization.
+- Previous and Next.
+
+Test actual Java programs.
+
+### Phase 3 – C and C++ Support
+
+Implement:
+
+- GCC/G++ debug compilation.
+- GDB/MI integration.
+- Variable tracking.
+- Pointer visualization.
+- References.
+- Heap allocation.
+- Memory relationships.
+- Structs and classes.
+
+Test pointer-heavy programs and complex data structures.
+
+### Phase 4 – Advanced Debugging
+
+Implement:
+
+- Step Into.
+- Step Over.
+- Step Out.
+- Breakpoints.
+- Watch Expressions.
+- Inline ghost values.
+- Branch tracking.
+- Loop tracking.
+- Keyframe and delta engine.
+- Timeline scrubbing.
+- Trace export/import.
+
+### Phase 5 – Specialized Visualizers
+
+Implement:
+
+- Linked Lists.
+- Stacks.
+- Queues.
+- Trees.
+- Graphs.
+- Sorting.
+- Searching.
+- Hashing.
+- Dynamic Programming.
+- Operating Systems.
+- Digital Electronics.
+- Computer Organization.
+- OOP.
+
+### Phase 6 – Final Product
+
+Implement:
+
+- User accounts.
+- Saved programs.
+- Saved traces.
+- Favorites.
+- Learning progress.
+- Search.
+- Responsive design.
+- Light and dark themes.
+- Performance optimization.
+- Security testing.
+- Deployment.
+
+---
+
+# PART 24 – TESTING AND QUALITY CONTROL
+
+## 37. Mandatory test cases
+
+Test every language adapter using real programs.
+
+Include:
+
+- Simple arithmetic.
+- Multiple input statements.
+- Arrays.
+- Multidimensional arrays.
+- Nested loops.
+- Infinite loops.
+- Recursion.
+- Nested functions.
+- Linked lists.
+- Trees.
+- Pointer manipulation.
+- Object creation.
+- Object destruction.
+- Constructors.
+- Destructors.
+- Exceptions.
+- File operations.
+- Multiple source files.
+- Programs exceeding 1,000 lines.
+- Long execution histories.
+- Previous and Next restoration.
+- Trace export.
+- Trace import.
+
+Compare the recorded execution events against actual debugger behavior.
+
+Verify:
+- Correct source line.
+- Correct variable values.
+- Correct function calls.
+- Correct memory information where supported.
+- Correct output.
+- Correct input handling.
+- Correct Previous and Next behavior.
+
+Never claim a feature is complete without testing it.
+
+---
+
+# PART 25 – IMPORTANT DEVELOPMENT RULES
+
+## 38. Non-negotiable requirements
+
+1. Never create fake execution.
+2. Never replace user code with sample code.
+3. Never generate predefined animations when the user requests their own code to be visualized.
+4. Never invent variable values.
+5. Never invent physical memory addresses.
+6. Never skip actual execution events that the debugger exposes and the product promises to display.
+7. Never move the arrow independently of the execution engine.
+8. Never make Previous and Next simple UI animations.
+9. Never freeze the browser on large programs.
+10. Never run arbitrary untrusted code directly on the main server.
+11. Never use unrestricted eval for code execution or watch expressions.
+12. Never mark unfinished functionality as completed.
+13. Never create buttons that do nothing.
+14. Never put the entire application into one source file.
+15. Never compromise diagram clarity for decorative effects.
+
+When a particular language feature cannot be traced accurately, show a clear limitation instead of pretending it is supported.
+
+---
+
+# PART 26 – FINAL PRODUCT EXPECTATION
+
+My vision for AlgoVerse is:
+
+I open the website.
+
+I paste my own Java, C, C++, or Python program.
+
+The website analyzes the code.
+
+It asks me for the required input.
+
+I provide the input.
+
+I click Start Visualization.
+
+The website begins executing my actual program.
+
+I see the source code on one side.
+
+I see a clear arrow pointing to the exact executing line.
+
+I see variables and memory changing.
+
+I see the corresponding data structure or diagram updating.
+
+I see the execution explanation.
+
+I press Next.
+
+The program advances to its next actual execution event.
+
+I press Previous.
+
+The exact previous state is restored.
+
+I can use Step Into, Step Over, Step Out, Watch Expressions, and breakpoints.
+
+This must work not only for data structures but also for normal programming, algorithms, loops, conditions, functions, recursion, OOP, pointers, memory, operating systems, and other supported concepts.
+
+The website must be extensible so that new visualizers and language adapters can be added without rewriting the application.
+
+## FIRST ACTION – START BUILDING
+
+Do not just explain how you would build the application.
+
+Start creating the actual project.
+
+Follow these instructions:
+
+1. Inspect the development environment.
+2. Create the monorepo structure.
+3. Set up the frontend and backend.
+4. Define the canonical ExecutionEvent schema.
+5. Create the original AlgoVerse design system.
+6. Build the Monaco code editor.
+7. Implement the Python tracing runner.
+8. Connect the frontend and backend.
+9. Implement real line-by-line execution.
+10. Implement Next and Previous.
+11. Implement variable tracking and call stack.
+12. Implement the input system.
+13. Test everything using real Python programs.
+
+After Phase 1 is complete, demonstrate the working application before moving to Phase 2.
+
+Maintain a development checklist and update it after each milestone.
+
+If a task is too large for one session, continue from the existing project rather than restarting or replacing working code.
+
+Do not sacrifice working functionality for the appearance of completion.
+
+**FINAL GOAL: Build AlgoVerse into a premium, accurate, universal code execution and visualization platform where users can understand exactly what their own programs do, one execution step at a time.**

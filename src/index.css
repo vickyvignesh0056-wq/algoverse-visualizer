@@ -1,0 +1,245 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid #8b5cf6;
+  outline-offset: 2px;
+}
+
+/* Monaco Editor execution decorations */
+.algoverse-active-line {
+  background-color: rgba(139, 92, 246, 0.16) !important;
+  border-top: 1px solid rgba(139, 92, 246, 0.45);
+  border-bottom: 1px solid rgba(139, 92, 246, 0.45);
+}
+
+.dark .algoverse-active-line {
+  background-color: rgba(139, 92, 246, 0.28) !important;
+  border-top: 1px solid rgba(168, 85, 247, 0.72);
+  border-bottom: 1px solid rgba(168, 85, 247, 0.72);
+  box-shadow: inset 3px 0 0 #a855f7;
+}
+
+.algoverse-next-line {
+  background-color: rgba(6, 182, 212, 0.08) !important;
+  border-top: 1px dashed rgba(6, 182, 212, 0.4);
+  border-bottom: 1px dashed rgba(6, 182, 212, 0.4);
+}
+
+.dark .algoverse-next-line {
+  background-color: rgba(34, 211, 238, 0.1) !important;
+  border-top: 1px dashed rgba(34, 211, 238, 0.45);
+  border-bottom: 1px dashed rgba(34, 211, 238, 0.45);
+}
+
+.algoverse-stdin-line {
+  background-color: rgba(6, 182, 212, 0.18) !important;
+  border-top: 1px solid rgba(6, 182, 212, 0.6);
+  border-bottom: 1px solid rgba(6, 182, 212, 0.6);
+}
+
+.algoverse-visited-line {
+  background-color: rgba(148, 163, 184, 0.06);
+}
+
+.algoverse-error-line {
+  background-color: rgba(239, 68, 68, 0.18) !important;
+  border-top: 1px solid rgba(239, 68, 68, 0.55);
+  border-bottom: 1px solid rgba(239, 68, 68, 0.55);
+}
+
+.algoverse-gutter-arrow::before {
+  content: '➜';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #7c3aed;
+  font-weight: 700;
+  font-size: 13px;
+  font-family: var(--font-mono);
+}
+
+.dark .algoverse-gutter-arrow::before {
+  color: #c084fc;
+}
+
+.algoverse-gutter-next::before {
+  content: '▸';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #0891b2;
+  font-weight: 700;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.dark .algoverse-gutter-next::before {
+  color: #67e8f9;
+}
+
+.algoverse-gutter-stdin::before {
+  content: '⌨';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #0891b2;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.dark .algoverse-gutter-stdin::before {
+  color: #22d3ee;
+}
+
+.algoverse-breakpoint-glyph::before {
+  content: '◆';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: #dc2626;
+  font-size: 12px;
+}
+
+.dark .algoverse-breakpoint-glyph::before {
+  color: #f87171;
+}
+
+.algoverse-assigned-token-new {
+  background-color: rgba(16, 185, 129, 0.22);
+  border-bottom: 2px solid #10b981;
+  border-radius: 2px;
+}
+
+.dark .algoverse-assigned-token-new {
+  background-color: rgba(52, 211, 153, 0.24);
+  border-bottom: 2px solid #34d399;
+}
+
+.algoverse-assigned-token-upd {
+  background-color: rgba(139, 92, 246, 0.24);
+  border-bottom: 2px solid #8b5cf6;
+  border-radius: 2px;
+}
+
+.dark .algoverse-assigned-token-upd {
+  background-color: rgba(192, 132, 252, 0.26);
+  border-bottom: 2px solid #c084fc;
+}
+
+.algoverse-inline-ghost {
+  color: #475569 !important;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  margin-left: 10px;
+  padding: 1px 8px;
+  border-radius: 9999px;
+  background-color: rgba(139, 92, 246, 0.14);
+}
+
+.dark .algoverse-inline-ghost {
+  color: #e9d5ff !important;
+  background-color: rgba(139, 92, 246, 0.32);
+  border: 1px solid rgba(168, 85, 247, 0.5);
+}
+
+.algoverse-inline-ghost-active {
+  color: #5b21b6 !important;
+  font-weight: 600;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  margin-left: 10px;
+  padding: 1px 8px;
+  border-radius: 9999px;
+  background-color: rgba(139, 92, 246, 0.18);
+}
+
+.dark .algoverse-inline-ghost-active {
+  color: #f3e8ff !important;
+  background-color: rgba(147, 51, 234, 0.42);
+  border: 1px solid rgba(192, 132, 252, 0.65);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+/* Print stylesheet for Printable PDF Trace Table Export */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #algoverse-printable-trace,
+  #algoverse-printable-trace * {
+    visibility: visible;
+  }
+  #algoverse-printable-trace {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    padding: 20px !important;
+    font-size: 11px !important;
+  }
+  #algoverse-printable-trace .no-print {
+    display: none !important;
+  }
+  #algoverse-printable-trace table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  #algoverse-printable-trace th,
+  #algoverse-printable-trace td {
+    border: 1px solid #cbd5e1 !important;
+    padding: 6px 8px !important;
+    color: #0f172a !important;
+    background: #ffffff !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

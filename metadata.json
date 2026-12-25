@@ -1,0 +1,6 @@
+{
+  "name": "AlgoVerse",
+  "description": "Universal Code Execution, Debugging & Interactive Computer Science Visualization Platform. Understand Every Line. Visualize Every Step.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
